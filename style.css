@@ -27,7 +27,6 @@ a { color: var(--brand); text-underline-offset: 2px; }
 .card h2 { margin: 0; font-size: 1.15rem; }
 .card p { margin: 2px 0 8px; }
 .links a { margin-right: 16px; font-weight: 600; }
-.back { display: inline-block; margin-bottom: 24px; font-weight: 600; }
 .summary { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px 20px; }
 .summary li { margin: 6px 0; }
 footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
